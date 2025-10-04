@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoVisualizer xmlns="http://schemas.microsoft.com/vstudio/debugger/natvis/2010">
+	<Type Name="bhavesh::v0_0::detail::matrix::_tMatrixData&lt;*&gt;">
+		<DisplayString Condition="_m_pBegin">{{ shape = ({_m_zM}, {_m_zN}) }}</DisplayString>
+		<DisplayString>Empty Matrix</DisplayString>
+		<Expand>
+			<Item Name="rows" Condition="_m_pBegin">_m_zM</Item>
+			<Item Name="cols" Condition="_m_pBegin">_m_zN</Item>
+			<ArrayItems Condition="_m_pBegin">
+				<Direction>Forward</Direction>
+				<Rank>2</Rank>
+				<Size>$i?_m_zM:_m_zN</Size>
+				<ValuePointer>_m_pBegin</ValuePointer>
+			</ArrayItems>
+		</Expand>
+	</Type>
+
+</AutoVisualizer>
